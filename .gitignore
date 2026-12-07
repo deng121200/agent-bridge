@@ -1,0 +1,3 @@
+.bridge/
+*.log
+node_modules/
